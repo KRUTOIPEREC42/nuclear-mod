@@ -1,0 +1,9 @@
+{
+  "block.nuclearmod.nuke_bomb": "Nuclear Bomb",
+  "block.nuclearmod.radioactive_soil": "Radioactive Soil",
+  "item.nuclearmod.geiger_counter": "Geiger Counter",
+  "item.nuclearmod.anti_rad_pills": "Anti-Rad Pills",
+  "effect.nuclearmod.radiation": "Radiation",
+  "itemGroup.nuclearmod": "Nuclear Mod",
+  "message.nuclearmod.geiger": "Radiation: %s"
+}

@@ -1,0 +1,9 @@
+{
+  "block.nuclearmod.nuke_bomb": "Ядерная бомба",
+  "block.nuclearmod.radioactive_soil": "Радиоактивная почва",
+  "item.nuclearmod.geiger_counter": "Счётчик Гейгера",
+  "item.nuclearmod.anti_rad_pills": "Таблетки от радиации",
+  "effect.nuclearmod.radiation": "Радиация",
+  "itemGroup.nuclearmod": "Ядерный мод",
+  "message.nuclearmod.geiger": "Радиация: %s"
+}
